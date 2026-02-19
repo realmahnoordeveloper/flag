@@ -1,0 +1,28 @@
+.main{
+   
+    height: 300px;
+    width: 450px;
+
+}
+.a{
+height: 300px;
+width: 150px;
+background-color:#00a652 ;
+
+}
+.b{
+    height: 300px;
+    width: 150px;
+    background-color:#fef200 ;
+    position: absolute;
+    bottom: 343px;
+    left: 140px;
+}
+.c{
+    background-color:#0065b3 ;
+     height: 300px;
+    width: 150px;
+    position: absolute;
+     bottom: 343px;
+     left: 280px;
+}

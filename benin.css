@@ -1,0 +1,21 @@
+.a{
+    background-color: #00a652;
+    height: 400px;
+    width: 250px;
+}
+.b{
+    background-color: #fef200;
+    height: 200px;
+    width: 400px;
+    position: absolute;
+    bottom: 443px;
+    left: 258px;
+}
+.c{
+    background-color: #ed1b24;
+    height: 200px;
+    width: 400px;
+    position: absolute;
+    bottom: 243px;
+    left: 258px;
+}
